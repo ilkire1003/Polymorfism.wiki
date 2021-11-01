@@ -8,3 +8,4 @@ Vi fandt nogle klasser vi ville arbejde med og fandt ud af hvad vi vil sortere
 Kravene til projekter er sortering med algoritme, fejlhåndtering, kravspecifikation, funktionsspecifikation, opstilling af kode, polymorfism, bruger test, logbog
 
 ## Mandag 1. november
+Vi opsatte database, lavede issues, og tasks
