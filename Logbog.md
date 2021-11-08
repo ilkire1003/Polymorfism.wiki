@@ -9,3 +9,6 @@ Kravene til projekter er sortering med algoritme, fejlhåndtering, kravspecifika
 
 ## Mandag 1. november
 Vi opsatte database, lavede issues, og tasks
+
+## Mandag 8. november
+Færdiggør opsætning af database, iteration 2, scene builder, metode forklaring, opstille array
