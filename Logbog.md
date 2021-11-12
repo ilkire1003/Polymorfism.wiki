@@ -12,3 +12,6 @@ Vi opsatte database, lavede issues, og tasks
 
 ## Mandag 8. november
 Færdiggør opsætning af database, iteration 2, scene builder, metode forklaring, opstille array
+
+## Fredag 12.november
+Færdiggør database, ERD
